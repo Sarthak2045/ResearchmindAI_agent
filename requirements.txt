@@ -1,0 +1,27 @@
+# requirements.txt
+
+# --- AI & Agent Framework ---
+langchain==0.2.14
+langchain-core==0.2.38
+langchain-openai==0.1.22
+langchain-groq==0.1.9
+langchain-community==0.2.12
+langgraph==0.2.16
+langgraph-checkpoint-sqlite==1.0.4
+
+# --- Tools & Utilities ---
+tavily-python==0.4.0
+beautifulsoup4==4.12.3
+faiss-cpu==1.8.0.post1
+tiktoken==0.7.0
+httpx==0.27.0
+python-dotenv==1.0.1
+
+# --- Backend API ---
+fastapi==0.112.1
+uvicorn==0.30.6
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# --- Frontend UI ---
+streamlit==1.37.1

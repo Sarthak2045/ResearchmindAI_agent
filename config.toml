@@ -1,0 +1,15 @@
+# .streamlit/config.toml
+
+[theme]
+# Pure, high-contrast black and white palette
+primaryColor = "#ffffff"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#080808"
+textColor = "#ffffff"
+
+# Elegant serif typography
+font = "serif"
+
+[server]
+# Removes the default "Deploy" button and Streamlit menu for a cleaner look
+toolbarMode = "minimal"
